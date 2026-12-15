@@ -1,0 +1,722 @@
+{
+ "clearview-fencing-front-garden": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 720,
+    "h": 960
+   }
+  ]
+ },
+ "clearview-fence-long-boundary": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 857
+   },
+   {
+    "w": 1120,
+    "h": 1501
+   }
+  ]
+ },
+ "clearview-fence-side-passage": {
+  "sizes": [
+   {
+    "w": 473,
+    "h": 860
+   },
+   {
+    "w": 528,
+    "h": 960
+   }
+  ]
+ },
+ "clearview-fence-new-build": {
+  "sizes": [
+   {
+    "w": 473,
+    "h": 860
+   },
+   {
+    "w": 528,
+    "h": 960
+   }
+  ]
+ },
+ "clearview-panel-concrete-pillars": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "clearview-infill-boundary-wall": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "clearview-infill-wall-front-yard": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "clearview-fence-anti-climb-spikes": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "white-mesh-fence-gate": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "brown-mesh-fence-spikes": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 960,
+    "h": 1280
+   }
+  ]
+ },
+ "clearview-fence-corner-property": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "mesh-fence-garden-path": {
+  "sizes": [
+   {
+    "w": 397,
+    "h": 860
+   },
+   {
+    "w": 693,
+    "h": 1501
+   }
+  ]
+ },
+ "clearview-fence-lawn": {
+  "sizes": [
+   {
+    "w": 391,
+    "h": 860
+   },
+   {
+    "w": 682,
+    "h": 1499
+   }
+  ]
+ },
+ "clearview-fence-garden-boundary": {
+  "sizes": [
+   {
+    "w": 391,
+    "h": 860
+   },
+   {
+    "w": 682,
+    "h": 1499
+   }
+  ]
+ },
+ "mesh-fence-suburban-garden": {
+  "sizes": [
+   {
+    "w": 397,
+    "h": 860
+   },
+   {
+    "w": 693,
+    "h": 1501
+   }
+  ]
+ },
+ "clearview-fence-hedge": {
+  "sizes": [
+   {
+    "w": 391,
+    "h": 860
+   },
+   {
+    "w": 682,
+    "h": 1499
+   }
+  ]
+ },
+ "clearview-fence-pavement": {
+  "sizes": [
+   {
+    "w": 396,
+    "h": 859
+   },
+   {
+    "w": 692,
+    "h": 1501
+   }
+  ]
+ },
+ "clearview-fence-open-ground": {
+  "sizes": [
+   {
+    "w": 391,
+    "h": 860
+   },
+   {
+    "w": 682,
+    "h": 1499
+   }
+  ]
+ },
+ "clearview-fence-anti-climb-garden": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1080,
+    "h": 1440
+   }
+  ]
+ },
+ "clearview-fence-street-front": {
+  "sizes": [
+   {
+    "w": 396,
+    "h": 859
+   },
+   {
+    "w": 692,
+    "h": 1501
+   }
+  ]
+ },
+ "clearview-fence-mountain-view": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "mesh-fence-mountain-backdrop": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "clearview-fence-razor-top": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "palisade-fence-on-wall": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 720,
+    "h": 960
+   }
+  ]
+ },
+ "galvanised-palisade-fence-home": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 857
+   },
+   {
+    "w": 1120,
+    "h": 1501
+   }
+  ]
+ },
+ "palisade-fence-triple-spike": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 857
+   },
+   {
+    "w": 1120,
+    "h": 1501
+   }
+  ]
+ },
+ "palisade-fence-corner": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 960,
+    "h": 1280
+   }
+  ]
+ },
+ "palisade-fence-on-screen-wall": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 960,
+    "h": 1280
+   }
+  ]
+ },
+ "black-spear-top-palisade": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "bronze-palisade-gravel-garden": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "bronze-palisade-fence-sign": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 960,
+    "h": 1280
+   }
+  ]
+ },
+ "black-palisade-townhouse": {
+  "sizes": [
+   {
+    "w": 397,
+    "h": 860
+   },
+   {
+    "w": 693,
+    "h": 1501
+   }
+  ]
+ },
+ "galvanised-palisade-commercial": {
+  "sizes": [
+   {
+    "w": 397,
+    "h": 860
+   },
+   {
+    "w": 693,
+    "h": 1501
+   }
+  ]
+ },
+ "palisade-fence-installation": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "palisade-fence-shopfront": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 960,
+    "h": 1280
+   }
+  ]
+ },
+ "slatted-fence-horizontal-steel": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "slatted-pedestrian-gate": {
+  "sizes": [
+   {
+    "w": 484,
+    "h": 860
+   },
+   {
+    "w": 844,
+    "h": 1499
+   }
+  ]
+ },
+ "slatted-fence-spikes": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 480
+   },
+   {
+    "w": 1200,
+    "h": 900
+   }
+  ]
+ },
+ "mesh-sliding-gate-driveway": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 720,
+    "h": 960
+   }
+  ]
+ },
+ "mesh-driveway-gate": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 720,
+    "h": 960
+   }
+  ]
+ },
+ "pedestrian-gate-yellow-house": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 480
+   },
+   {
+    "w": 1200,
+    "h": 900
+   }
+  ]
+ },
+ "double-swing-gate-mesh": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "sliding-gate-carport": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 480
+   },
+   {
+    "w": 1200,
+    "h": 900
+   }
+  ]
+ },
+ "pedestrian-gate-lock-box": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 960,
+    "h": 1280
+   }
+  ]
+ },
+ "galvanised-sliding-gate": {
+  "sizes": [
+   {
+    "w": 391,
+    "h": 860
+   },
+   {
+    "w": 682,
+    "h": 1499
+   }
+  ]
+ },
+ "sliding-gate-paved-driveway": {
+  "sizes": [
+   {
+    "w": 397,
+    "h": 860
+   },
+   {
+    "w": 693,
+    "h": 1501
+   }
+  ]
+ },
+ "gate-installation-on-site": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 720,
+    "h": 960
+   }
+  ]
+ },
+ "sliding-gate-western-cape": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1126,
+    "h": 1501
+   }
+  ]
+ },
+ "pedestrian-gate-spikes": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "mesh-gates-paved-yard": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "double-gate-sandy-yard": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "sliding-gate-motor": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "gate-remote-control": {
+  "sizes": [
+   {
+    "w": 391,
+    "h": 860
+   },
+   {
+    "w": 682,
+    "h": 1499
+   }
+  ]
+ },
+ "automated-mesh-gate": {
+  "sizes": [
+   {
+    "w": 391,
+    "h": 860
+   },
+   {
+    "w": 682,
+    "h": 1499
+   }
+  ]
+ },
+ "gate-motor-anti-theft-cage": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "electric-fence-on-wall": {
+  "sizes": [
+   {
+    "w": 628,
+    "h": 861
+   },
+   {
+    "w": 1080,
+    "h": 1480
+   }
+  ]
+ },
+ "clearview-fence-tops-spar": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 720,
+    "h": 960
+   }
+  ]
+ },
+ "high-security-fence-saps-academy-paarl": {
+  "sizes": [
+   {
+    "w": 391,
+    "h": 860
+   },
+   {
+    "w": 682,
+    "h": 1499
+   }
+  ]
+ },
+ "mesh-panels-workshop": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 853
+   },
+   {
+    "w": 1125,
+    "h": 1500
+   }
+  ]
+ },
+ "elrhon-fencing-sign": {
+  "sizes": [
+   {
+    "w": 640,
+    "h": 335
+   },
+   {
+    "w": 1080,
+    "h": 565
+   }
+  ]
+ }
+}
